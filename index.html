@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobil Uygulama Soru Ezberleme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <p class="eyebrow">BMU1422</p>
+      <h1>Mobil Uygulama Soru Ezberleme</h1>
+      <p class="hero-text">
+        Soruları karıştır, şıkları karıştır, cevap ver. Doğruysa sistem kendisi ilerlesin,
+        yanlışsa kontrol sende kalsın.
+      </p>
+    </header>
+
+    <main class="panel">
+      <section id="start-screen" class="screen active">
+        <div class="card intro-card">
+          <div>
+            <p class="card-label">Hazırlık</p>
+            <h2>Teste Başla</h2>
+            <p class="muted">
+              Şimdilik HAFTA 1 yüklü. Yeni soru setlerini gönderdikçe aynı arayüze ekleyeceğim.
+            </p>
+          </div>
+
+          <div class="toggle-list">
+            <label class="toggle">
+              <input id="shuffle-questions" type="checkbox">
+              <span>Soruları karıştır</span>
+            </label>
+
+            <label class="toggle">
+              <input id="shuffle-options" type="checkbox">
+              <span>Şıkları karıştır</span>
+            </label>
+          </div>
+
+          <button id="start-button" class="primary-button">Başla</button>
+        </div>
+      </section>
+
+      <section id="quiz-screen" class="screen">
+        <div class="card quiz-card">
+          <div class="quiz-topbar">
+            <div>
+              <p id="week-label" class="card-label"></p>
+              <h2 id="question-title"></h2>
+            </div>
+            <div id="progress-pill" class="progress-pill"></div>
+          </div>
+
+          <div class="progress-track">
+            <div id="progress-bar" class="progress-bar"></div>
+          </div>
+
+          <p id="question-text" class="question-text"></p>
+          <div id="question-meta" class="question-meta"></div>
+          <div id="answer-area" class="answer-area"></div>
+
+          <div id="feedback-box" class="feedback-box" aria-live="polite"></div>
+
+          <div class="actions">
+            <button id="check-button" class="primary-button">Cevabı Kontrol Et</button>
+            <button id="next-button" class="secondary-button hidden">Sonraki Soru</button>
+            <button id="restart-button" class="ghost-button">Başa Dön</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
